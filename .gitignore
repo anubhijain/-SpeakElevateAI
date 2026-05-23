@@ -1,0 +1,14 @@
+venv/
+__pycache__/
+*.pyc
+.env
+temp_*
+.DS_Store
+
+backend/ml_models/
+backend/*.db
+
+.idea/
+.vscode/
+
+node_modules/
